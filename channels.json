@@ -3,6 +3,15 @@
   "packageName": "au.com.zaw.customtv.test",
   "releases": [
     {
+      "versionName": "V0.2.13",
+      "versionCode": 2013,
+      "minSdk": 26,
+      "channel": "pre-release",
+      "apkUrl": "https://github.com/Z-Assorted-Works/CustomTV-Updates/releases/download/V0.2.13/CustomTV-V0.2.13-b406ba28.apk",
+      "bytes": 108002,
+      "sha256": "e1f145ea75557659c812c56491bc4a9cb396bdaa00421cb6f26a79c796082c68"
+    },
+    {
       "versionName": "V0.2.11",
       "versionCode": 2011,
       "minSdk": 26,
